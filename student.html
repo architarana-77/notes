@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width ,initial-scale=1.0">
+        <title>Student's grade</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            function marks(){
+                let marks=prompt("Enter the marks of the students:");
+                if(marks>=90&&marks<=100){
+                    document.write("Your grade is A");
+                }else if(marks>=80&& marks<=89){
+                    document.write("Your grade is B");
+                }else if(marks>=70&& marks<=79){
+                    document.write("Your grade is C");
+                }else if(marks>=60&& marks<=69){
+                    document.write("Your grade is D");
+                }else{
+                    document.write("Fail");
+                }
+            }
+            marks();
+        </script>
+    </body>
+</html>
